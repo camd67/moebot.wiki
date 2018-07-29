@@ -1,5 +1,5 @@
 # [Home](https://github.com/camd67/moebot/wiki/Home)
-* [Developing new things for moebot](https://github.com/camd67/moebot/wiki/develop)
+* [Developing new things for moebot](https://github.com/camd67/moebot/wiki/developer)
 # Commands
 * [help](https://github.com/camd67/moebot/wiki/help)
 * [changelog](https://github.com/camd67/moebot/wiki/changelog)

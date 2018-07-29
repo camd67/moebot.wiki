@@ -15,4 +15,6 @@
 * [sub](https://github.com/camd67/moebot/wiki/sub)
 * [timer](https://github.com/camd67/moebot/wiki/timer)
 # Features
-* [veteran status](https://github.com/camd67/moebot/wiki/veteran)
+* [Veteran status and rank](https://github.com/camd67/moebot/wiki/veteran)
+* [Rule confirmation and auto-roles](https://github.com/camd67/moebot/wiki/autoroles)
+* [Roles that require confirmation](https://github.com/camd67/moebot/wiki/securityroles)

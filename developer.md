@@ -26,3 +26,8 @@ Steps to start working:
 These are some general tips to make moebot development easier.
 * If your editor supports it, turn on `go fmt on file save` to stay in line style wise with the rest of the project. Every file needs to go through `go fmt`
 * We have two style linters [code report](https://www.codefactor.io/repository/github/camd67/moebot) and [go report card](https://goreportcard.com/report/github.com/camd67/moebot) make sure to check them to see stuff we can improve upon and make sure your code doesn't have any errors with the tools! If there's a disagreement with the tools bring it up in the pull request and we can discuss.
+
+## Setup (website)
+* Follow setup for discord bot
+* Edit your hosts file to include `127.0.0.1 local.moebot.moe`
+* Go into your browser and go to `local.moebot.moe`

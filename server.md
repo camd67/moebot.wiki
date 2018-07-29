@@ -1,6 +1,6 @@
 # Server Command
 ## `.moe server [<configName> <configValue>]`
-## Min permission level: Mod
+## Min permission level: `Mod`
 Sets a configuration value for this current server. Note that `configName` needs to be one word. Providing no arguments will list all current configurations for this server, as well as any misconfigurations that would break things.
 
 [Finding discord IDs](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-)
@@ -19,3 +19,11 @@ Sets a configuration value for this current server. Note that `configName` needs
 * `Enabled` - boolean (true or false) flag to enable or disable **ALL** of moebot in this server. Note that even if moebot is disabled the server owner can still run any command.
 
 # Configurations
+## Setting up a veteran status system
+You'll need to set both `VeteranRank` to a number and `VeteranRole` to a valid discord role ID.
+## Setting up an automated role assignment when a user joins a server
+Set `StarterRole` to a valid role ID
+## Setting up a gated server where you must read the rules
+Set `StarterRole` to a valid role ID, which will be assigned when a user first joins the server. Then set `BaseRole` to a role ID you want to assign AFTER the user reads the rules. Then set `RuleAgreement` which will be matched against any text that user enters into the server until they lose `StarterRole`. Note that all spaces and punctuation are removed from the message before checking for equality.
+## Turning off all moebot features without removing her from the server
+`.moe server enabled false`

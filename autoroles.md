@@ -1,0 +1,4 @@
+# Setting up an automated role assignment when a user joins a server
+Set `.moe server StarterRole <role ID>` to a valid role ID
+# Setting up a gated server where you must read the rules
+Set `.moe server StarterRole <role ID>` to a valid role ID, which will be assigned when a user first joins the server. Then set `.moe server BaseRole <role ID>` to a role ID you want to assign AFTER the user reads the rules. Then set `.moe server RuleAgreement <agreement text>` which will be matched against any text that user enters into the server until they lose `StarterRole`. Note that all spaces and punctuation are removed from the message before checking for equality.

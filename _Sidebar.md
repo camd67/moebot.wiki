@@ -1,3 +1,17 @@
 # [Home](https://github.com/camd67/moebot/wiki/Home)
 # Commands
-* [help](https://github.com/camd67/moebot/wiki/Help)
+* [help](https://github.com/camd67/moebot/wiki/help)
+* [changelog](https://github.com/camd67/moebot/wiki/changelog)
+* [profile](https://github.com/camd67/moebot/wiki/profile)
+* [server](https://github.com/camd67/moebot/wiki/server)
+* [role](https://github.com/camd67/moebot/wiki/role)
+* [roleset](https://github.com/camd67/moebot/wiki/roleset)
+* [groupset](https://github.com/camd67/moebot/wiki/groupset)
+* [permit](https://github.com/camd67/moebot/wiki/permit)
+* [poll](https://github.com/camd67/moebot/wiki/poll)
+* [togglemention](https://github.com/camd67/moebot/wiki/togglemention)
+* [pinmove](https://github.com/camd67/moebot/wiki/pinmove)
+* [sub](https://github.com/camd67/moebot/wiki/sub)
+* [timer](https://github.com/camd67/moebot/wiki/timer)
+# Features
+* [veteran status](https://github.com/camd67/moebot/wiki/veteran)

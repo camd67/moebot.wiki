@@ -8,19 +8,20 @@ Steps to start working:
 5. Create a [discord bot user](https://discordapp.com/developers/applications/). Make sure to enable this as a bot user and not just a normal bot. Currently `REQUIRES OAUTH2 CODE GRANT` can remain unchecked. Keep this page open for the next step
 ## Setting up moebot herself
 1. Clone moebot into your GOPATH
-2. Open a terminal and navigate to the folder you just cloned
-3. Run the following commands in order in order to install all required go dependencies for moebot:
+1. Open a terminal and navigate to the folder you just cloned
+1. Run the following commands in order in order to install all required go dependencies for moebot:
     * `cd moebot_bot`
     * `dep ensure`
     * `cd ../`
-4. Duplicate both `pg_pass.example.txt` and `mb_config.example.txt` and rename them to `pg_pass.secret` and `mb_config.secret` respectively.
-5. Replace the contents of `pg_pass.secret` with a password for moebot's database. This can be whatever you want.
+1. Create your db volume with `docker volume create moebot-data`
+1. Duplicate both `pg_pass.example.txt` and `mb_config.example.txt` and rename them to `pg_pass.secret` and `mb_config.secret` respectively.
+1. Replace the contents of `pg_pass.secret` with a password for moebot's database. This can be whatever you want.
     * **IMPORTANT NOTE!** For some reason the default postgres docker image doesn't strip newlines so you must make sure that this file **does not end in a newline!** You may need to open in a "dumb" text editor
-6. Replace the contents of `mb_config.secret` with the information required. See [mb_config](https://github.com/camd67/moebot/wiki/mb_config) for more information on what needs to be in this file.
-7. Make sure docker is running and run the following command:
+1. Replace the contents of `mb_config.secret` with the information required. See [mb_config](https://github.com/camd67/moebot/wiki/mb_config) for more information on what needs to be in this file.
+1. Make sure docker is running and run the following command:
     * `docker-compose up --build` - if you want to have moebot tied to your terminal session, and follow all logs (recommended for development)
     * `docker-compose up -d --build` - if you want to have moebot always running in the background. You'll have to do a `docker logs moebot -f` in order to follow the logs for moebot.
-8. Moebot should be running now! Invite her to your server (`https://discordapp.com/developers/applications/<BOT ID>/oauth` has a useful URL generator) and make sure she's connected with `<PREFIX> ping`
+1. Moebot should be running now! Invite her to your server (`https://discordapp.com/developers/applications/<BOT ID>/oauth` has a useful URL generator) and make sure she's connected with `<PREFIX> ping`
 
 ## Speeding up development of moebot
 These are some general tips to make moebot development easier.
